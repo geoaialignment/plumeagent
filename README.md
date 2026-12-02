@@ -4,7 +4,7 @@ PlumeAgent is the code of a large language model agent whose tools attribute met
 
 - Developers: Jangwon Park, Taeyu Kim and Eungyu Park (GeoAI Alignment, Inc.)
 - Contact: Eungyu Park, park.eungyu@gmail.com
-- Archived code: https://doi.org/10.5281/zenodo.24239998 (versions of the PlumeAgent record)
+- Archived code: https://doi.org/10.5281/zenodo.24749808 (this public release; all versions: https://doi.org/10.5281/zenodo.24239997)
 - Data: https://doi.org/10.5281/zenodo.24362308 (CC BY 4.0; OpenStreetMap-derived outlines under ODbL 1.0)
 - Language: Python (tested with Python 3.11, numpy 2.4.6, scipy 1.17.1, shapely 2.2.0, pyproj 3.7.2)
 
